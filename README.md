@@ -24,6 +24,4 @@ The system is cost-effective, easy to implement, and can be extended to control 
 
 ## Output
 
-Command: 1 → LED ON
-
-Command: 0 → LED OFF
+<img width="1900" height="1050" alt="Image" src="https://github.com/user-attachments/assets/4ecfb523-1489-403d-b342-207fdd5ca1f1" />
